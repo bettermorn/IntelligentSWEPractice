@@ -2197,6 +2197,8 @@ layout: two-cols
 
 ## 实践
 - 准备答辩材料：幻灯片、演示Demo、答辩问题
+- 说明：幻灯片写作可用slidev https://cn.sli.dev/ ， 用GitHub Actions完成Slidev幻灯片。幻灯片markdown及其他文件可放在docs/slides
+- 画图可用 Mermaid
 - 参考 [作品答辩评分表](https://github.com/bettermorn/IntelligentSWEPractice/blob/main/Assessment.md#%E4%BD%9C%E5%93%81%E7%AD%94%E8%BE%A9%E8%AF%84%E5%88%86%E8%A1%A8)
 
 ---
