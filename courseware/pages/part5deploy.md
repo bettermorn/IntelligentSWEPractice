@@ -2192,7 +2192,7 @@ layout: two-cols
 完善作品：优化和迭代作品
 
 
-:right::
+::right::
 # 第16周
 
 ## 实践
