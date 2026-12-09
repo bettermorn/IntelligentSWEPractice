@@ -478,6 +478,10 @@ layout: two-cols-header
 - 防止跨站脚本攻击
 - 避免硬编码密钥
 
+参考 [CodeSecuritySKILL.md](https://github.com/bettermorn/agent-web-security/blob/main/CodeSecuritySKILL.md)
+[CodeSecuritySkill-使用说明.md](https://github.com/bettermorn/agent-web-security/blob/main/CodeSecuritySkill-%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)
+
+
 ::right::
 
 ## 工具支持
