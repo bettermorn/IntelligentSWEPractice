@@ -8,6 +8,10 @@ layout: end
 - 理解和应用敏捷开发方法
 - 应用和研究人工智能（如AI Agent），SE4AI，AI4SE
 
+# 可关注 基于本体智能体
+https://github.com/bettermorn/OffshoreWindOnMAgent
+https://github.com/bettermorn/domain-agent-starter
+
 课程结束 · 收获满满
 
 谢谢！
