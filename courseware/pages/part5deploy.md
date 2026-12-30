@@ -7,7 +7,7 @@ background: '#1e5f3a'
 # 第五部分
 ## 系统发布
 
-第 14-17 周
+第 13-17 周
 
 ---
 
@@ -23,13 +23,13 @@ background: '#1e5f3a'
 layout: two-cols
 ---
 
-# 第14周：理论
+# 第13周：理论
 
 - 部署和发布软件的方法及检查单
 
 ::right::
 
-# 第14周：实践
+# 第13周：实践
 
 - 部署作品
 - 完成docs/software/deployment.md，参考[健康智能助手Linux 云服务器部署指南](https://github.com/bettermorn/AIAgent/blob/main/code/IndustryAgent/HealthAssistant/deployment.md) 和 [海上风电场运维智能体部署指南](https://github.com/bettermorn/AIAgent/tree/main/code/IndustryAgent/WindOnMAgent/deployment.md)
@@ -2186,14 +2186,15 @@ repository-root/
 layout: two-cols
 ---
 ::left::
-# 第15周
+# 第14周
 
 ## 实践
-完善作品：优化和迭代作品
+小组交叉用户测试
 
+参考 https://bettermorn.github.io/IntelligentSWEPractice/courseware/209
 
 ::right::
-# 第16周
+# 第15周
 
 ## 实践
 - 准备答辩材料：幻灯片、演示Demo、答辩问题
@@ -2206,7 +2207,7 @@ layout: center
 class: text-center
 ---
 
-# 第17周
+# 第16周-第17周
 
 ## 🎓 作品答辩
 
