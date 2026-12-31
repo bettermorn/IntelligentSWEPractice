@@ -1442,7 +1442,7 @@ class: two-cols
 三个问题都回答“是”，才是**风险**。
 
 ---
-layout: two-cols-header
+layout: two-cols
 ---
 
 # 风险管理例 1：工期
@@ -1474,7 +1474,7 @@ layout: two-cols-header
 </v-click>
 
 ---
-layout: two-cols-header
+layout: two-cols
 ---
 
 # 风险管理例 2：人员（资源）
@@ -1515,7 +1515,7 @@ layout: two-cols-header
 </v-click>
 
 ---
-layout: two-cols-header
+layout: two-cols
 ---
 
 # 风险管理例 3：采购
@@ -1546,7 +1546,7 @@ layout: two-cols-header
 </v-click>
 
 ---
-layout: two-cols-header
+layout: two-cols
 ---
 
 # 风险管理例 4：正面风险（机会）
@@ -1577,7 +1577,7 @@ layout: two-cols-header
 </v-click>
 
 ---
-layout: two-cols-header
+layout: two-cols
 ---
 
 # 风险管理例 5：成本
